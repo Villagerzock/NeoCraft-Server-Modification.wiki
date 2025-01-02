@@ -1,3 +1,3 @@
-#Neocraft Command
-##Team Parameter
-###Accept Parameter
+# Neocraft Command
+## Team Parameter
+### Accept Parameter
